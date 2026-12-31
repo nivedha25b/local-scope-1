@@ -1,0 +1,29 @@
+{
+  "name": "local-scope",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "typecheck": "tsc --noEmit",
+    "lint": "expo lint"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "expo": "~58.1.5",
+    "expo-linking": "^58.0.18",
+    "expo-network": "~58.0.6",
+    "expo-router": "^58.1.2",
+    "expo-sqlite": "^58.0.20",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~58.0.4",
+    "typescript": "~6.0.3"
+  }
+}
